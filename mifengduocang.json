@@ -21,6 +21,10 @@
       "name": "海外线路"
     },
     {
+      "url": "https://raw.githubusercontent.com/apei583/ysc/refs/heads/main/haiwai.json",
+      "name": "海外线路2"
+    },
+    {
       "url": "https://jihulab.com/ymz1231/xymz/-/raw/main/ymshaoer",
       "name": "少儿频道"
     },
