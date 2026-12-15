@@ -91,7 +91,7 @@
   ],
   "ads": [],
   "flags": [],
-  "pic": "http://10.0.0.12:5678/img/",
+  "pic": "",
   "lives": [
     {
       "name": "GAT",
@@ -907,5 +907,5 @@
       "filterable": 1
     }
   ],
-  "spider": "./jar/0b3724abbc756b8911bf54d285818b65_offline.jar"
+  "spider": "./jar/aowu_local3.jar"
 }
