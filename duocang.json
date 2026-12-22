@@ -29,8 +29,8 @@
       "name": "少儿频道"
     },
     {
-      "url": "https://ysc.apei583.dpdns.org/shangdian.json",
-      "name": "下载商店"
+      "url": "https://gh-proxy.org/https://raw.githubusercontent.com/apei583/ysc/refs/heads/main/xiqu.json",
+      "name": "戏曲"
     },
     {
       "url": "https://gh-proxy.org/https://raw.githubusercontent.com/apei583/ysc/refs/heads/main/wangpan.json",
