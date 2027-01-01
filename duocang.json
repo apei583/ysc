@@ -1,11 +1,11 @@
 {
   "urls": [
     {
-      "url": "https://gh-proxy.org/https://raw.githubusercontent.com/apei583/ysc/refs/heads/main/ysc.json",
+      "url": "https://gh-proxy.org/https://raw.githubusercontent.com/apei583/fn/refs/heads/main/tvbox_api_v11.json",
       "name": "线路1"
     },
     {
-      "url": "https://github.chenc.dev/https://raw.githubusercontent.com/apei583/ysc/refs/heads/main/ysc.json",
+      "url": "https://github.chenc.dev/https://raw.githubusercontent.com/apei583/fn/refs/heads/main/tvbox_api_v11.json",
       "name": "线路2"
     },
     {
@@ -13,16 +13,8 @@
       "name": "线路3"
     },
     {
-      "url": "https://ysc.apei583.dpdns.org/ysc.json",
-      "name": "线路4"
-    },
-    {
-      "url": "https://raw.githubusercontent.com/apei583/ysc/refs/heads/main/ysc.json",
+      "url": "https://raw.githubusercontent.com/apei583/fn/refs/heads/main/tvbox_api_v11.json",
       "name": "海外线路"
-    },
-    {
-      "url": "https://raw.githubusercontent.com/apei583/ysc/refs/heads/main/haiwai.json",
-      "name": "海外线路2"
     },
     {
       "url": "https://jihulab.com/ymz1231/xymz/-/raw/main/ymshaoer",
